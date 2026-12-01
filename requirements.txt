@@ -3,7 +3,7 @@ opencv-python==4.14.0.94
 numpy==2.5.4
 Pillow==13.0.0
 onnxruntime==1.31.1
-insightface==1.0.1
+insightface==2.1
 pytesseract==0.3.13
 mrz==0.6.2
 zxing-cpp==3.1.1
